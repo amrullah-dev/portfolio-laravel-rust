@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+@import '@fluxui-dev/react/flux.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../js';
+
+@source not '../../src';
+@source not '../../storage';
+@source not '../../target';
+
+@font-face {
+    font-family: 'Timeless Sans';
+    src: url('../fonts/TimelessSansVF.woff2') format('woff2');
+    font-weight: 300 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    --font-sans:
+        'Timeless Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+        'Noto Color Emoji';
+}
+
+@layer base {
+    /* The variable font defaults to its Grotesk style; STYL 100 selects Timeless Sans... */
+    html {
+        font-variation-settings: 'STYL' 100;
+    }
+}

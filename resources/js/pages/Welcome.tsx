@@ -8,7 +8,7 @@ interface Props {
 }
 
 const links = [
-    { label: 'Laravel for Rust documentation', href: 'https://laravel.com/rust/docs' },
+    { label: 'Laravel Rust documentation', href: 'https://laravel.com/rust/docs' },
     { label: 'Flux for React documentation', href: 'https://fluxui.dev/react/docs/installation' },
     { label: 'Laravel Cloud', href: 'https://cloud.laravel.com' },
 ];
@@ -45,8 +45,8 @@ export default function Welcome({ laravelVersion }: Props) {
                         Authentication starter kit
                     </Heading>
                     <Text className="mt-2">
-                        A simple example of registration, login, and password reset, built with Laravel for Rust and
-                        Flux for React.
+                        A simple example of registration, login, and password reset, built with Laravel Rust and Flux
+                        for React.
                     </Text>
 
                     <ul className="mt-6 flex flex-col gap-2">
@@ -60,7 +60,7 @@ export default function Welcome({ laravelVersion }: Props) {
                     </ul>
 
                     <Text size="sm" variant="subtle" className="mt-8">
-                        Laravel for Rust v{laravelVersion}
+                        Laravel Rust v{laravelVersion}
                     </Text>
                 </Card>
             </main>

@@ -7,7 +7,7 @@ import AppLayout from '@/layouts/AppLayout';
 const resources = [
     {
         title: 'Documentation',
-        description: 'Learn routing, models, validation, queues, and everything else Laravel for Rust offers.',
+        description: 'Learn routing, models, validation, queues, and everything else Laravel Rust offers.',
         href: 'https://laravel.com/rust/docs',
     },
     {

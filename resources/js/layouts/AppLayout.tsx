@@ -1,12 +1,10 @@
-import { Dropdown, Header, Main, Profile, Sidebar, Spacer, useAppearance } from '@fluxui-dev/react';
-import type { Appearance } from '@fluxui-dev/react';
+import { Dropdown, Header, Main, Profile, Sidebar, Spacer } from '@fluxui-dev/react';
 import {
     ArrowRightStartOnRectangleIcon,
     Bars2Icon,
     BookOpenIcon,
     CodeBracketIcon,
     HomeIcon,
-    SwatchIcon,
 } from '@fluxui-dev/react/icons';
 import { usePage } from '@inertiajs/react';
 import type { ReactNode } from 'react';
@@ -78,19 +76,9 @@ export default function AppLayout({ children }: { children: ReactNode }) {
 }
 
 function UserMenu({ user }: { user: User }) {
-    const { appearance, setAppearance } = useAppearance();
-
     return (
         <Dropdown.Menu>
-            <Dropdown.Group heading={user.email}>
-                <Dropdown.Submenu heading="Appearance" icon={SwatchIcon}>
-                    <Dropdown.RadioGroup value={appearance} onValueChange={(value: Appearance) => setAppearance(value)}>
-                        <Dropdown.Radio value="light">Light</Dropdown.Radio>
-                        <Dropdown.Radio value="dark">Dark</Dropdown.Radio>
-                        <Dropdown.Radio value="system">System</Dropdown.Radio>
-                    </Dropdown.RadioGroup>
-                </Dropdown.Submenu>
-            </Dropdown.Group>
+            <Dropdown.Heading>{user.email}</Dropdown.Heading>
             <Dropdown.Separator />
             <Dropdown.Item href="/logout" method="post" icon={ArrowRightStartOnRectangleIcon}>
                 Log out

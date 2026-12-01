@@ -9,8 +9,6 @@ import {
 import { usePage } from '@inertiajs/react';
 import type { ReactNode } from 'react';
 
-import type { User } from '@/types/inertia';
-
 export default function AppLayout({ children }: { children: ReactNode }) {
     const { name, auth } = usePage().props;
     const user = auth.user!;
@@ -53,7 +51,7 @@ export default function AppLayout({ children }: { children: ReactNode }) {
                     <Dropdown.Trigger>
                         <Sidebar.Profile name={user.name} />
                     </Dropdown.Trigger>
-                    <UserMenu user={user} />
+                    <UserMenu />
                 </Dropdown>
             </Sidebar>
 
@@ -64,7 +62,7 @@ export default function AppLayout({ children }: { children: ReactNode }) {
                     <Dropdown.Trigger>
                         <Profile name={user.name} />
                     </Dropdown.Trigger>
-                    <UserMenu user={user} />
+                    <UserMenu />
                 </Dropdown>
             </Header>
 
@@ -75,11 +73,9 @@ export default function AppLayout({ children }: { children: ReactNode }) {
     );
 }
 
-function UserMenu({ user }: { user: User }) {
+function UserMenu() {
     return (
         <Dropdown.Menu>
-            <Dropdown.Heading>{user.email}</Dropdown.Heading>
-            <Dropdown.Separator />
             <Dropdown.Item href="/logout" method="post" icon={ArrowRightStartOnRectangleIcon}>
                 Log out
             </Dropdown.Item>

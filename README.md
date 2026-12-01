@@ -19,9 +19,7 @@ Laravel is accessible, powerful, and provides tools required for large, robust a
 
 ## About This Starter Kit
 
-This starter kit is a minimal Laravel for Rust application with registration, login, logout, and password reset, built with Inertia, React, and [Flux for React](https://fluxui.dev/react/docs/installation). The dashboard uses Flux's sidebar layout with an inset main panel, and the interface is set in [Timeless Sans](https://timeless.co/type).
-
-Timeless Sans is distributed under the [Timeless Free Font License](resources/fonts/LICENSE.md), which travels with the font file in `resources/fonts`.
+This starter kit is a minimal Laravel for Rust application with registration, login, logout, and password reset, built with Inertia, React, and [Flux for React](https://fluxui.dev/react/docs/installation). The dashboard uses Flux's sidebar layout with an inset main panel.
 
 ## Learning Laravel
 

@@ -9,23 +9,7 @@
 @source not '../../storage';
 @source not '../../target';
 
-@font-face {
-    font-family: 'Timeless Sans';
-    src: url('../fonts/TimelessSansVF.woff2') format('woff2');
-    font-weight: 300 800;
-    font-style: normal;
-    font-display: swap;
-}
-
 @theme {
-    --font-sans:
-        'Timeless Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
-        'Noto Color Emoji';
-}
-
-@layer base {
-    /* The variable font defaults to its Grotesk style; STYL 100 selects Timeless Sans... */
-    html {
-        font-variation-settings: 'STYL' 100;
-    }
+    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-sans--font-feature-settings: 'ss06', 'ss07';
 }

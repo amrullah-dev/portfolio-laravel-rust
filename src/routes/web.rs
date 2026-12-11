@@ -2,10 +2,10 @@ use laravel::auth::{Authenticate, RedirectIfAuthenticated};
 use laravel::prelude::*;
 
 use crate::http::handlers::auth::{password_reset_links, password_resets, registrations, sessions};
-use crate::http::handlers::{dashboard, welcome};
+use crate::http::handlers::{dashboard, portfolio};
 
 pub fn routes(route: &mut Router) {
-    route.get("/", welcome::show);
+    route.get("/", portfolio::show);
 
     route.middleware(RedirectIfAuthenticated).group(|route| {
         route.get("/register", registrations::create);
